@@ -100,4 +100,4 @@ the buffer. Keep calling `radioPoll()` to finish TX and resume listening.
 CRC errors discard one packet and leave RX active. After a timeout or SPI
 failure, reinitialize and configure the radio before retrying.
 
-*Readme written with AI assistance, code written by hand.
+Readme written with AI assistance, code written by hand. Referenced: semtech sx1276 implementation (https://github.com/Lora-net/LoRaMac-node)
